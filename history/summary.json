@@ -4,17 +4,17 @@
     "url": "https://novayasdescalzo.com/",
     "icon": "https://novayasdescalzo.com/img/favicon.ico",
     "slug": "no-vayas-descalzo",
-    "status": "up",
+    "status": "down",
     "uptime": "79.74%",
-    "uptimeDay": "99.03%",
-    "uptimeWeek": "99.86%",
-    "uptimeMonth": "99.90%",
-    "uptimeYear": "43.79%",
-    "time": 1127,
-    "timeDay": 7952,
-    "timeWeek": 3531,
-    "timeMonth": 1762,
-    "timeYear": 1077,
+    "uptimeDay": "99.97%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "99.93%",
+    "uptimeYear": "43.80%",
+    "time": 1112,
+    "timeDay": 10986,
+    "timeWeek": 5187,
+    "timeMonth": 2285,
+    "timeYear": 1130,
     "dailyMinutesDown": {
       "2026-05-06": 50,
       "2026-05-05": 1440,
@@ -230,7 +230,7 @@
       "2026-09-09": 1440,
       "2026-09-08": 1344,
       "2026-11-19": 29,
-      "2026-12-12": 14
+      "2026-12-12": 0
     }
   },
   {
@@ -398,7 +398,7 @@
       "2026-06-20": 51,
       "2026-06-26": 122,
       "2026-07-16": 33,
-      "2026-12-12": 192,
+      "2026-12-12": 257,
       "2026-12-11": 1440,
       "2026-12-10": 1440,
       "2026-12-09": 1440,
@@ -544,7 +544,7 @@
     "uptimeDay": "1.38%",
     "uptimeWeek": "0.40%",
     "uptimeMonth": "1.94%",
-    "uptimeYear": "71.75%",
+    "uptimeYear": "71.73%",
     "time": 948,
     "timeDay": 173,
     "timeWeek": 156,
@@ -661,7 +661,7 @@
       "2026-12-06": 1440,
       "2026-12-11": 1420,
       "2026-12-10": 1440,
-      "2026-12-12": 192
+      "2026-12-12": 257
     }
   }
 ]
