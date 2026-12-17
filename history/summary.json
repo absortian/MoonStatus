@@ -6,10 +6,10 @@
     "slug": "no-vayas-descalzo",
     "status": "up",
     "uptime": "79.82%",
-    "uptimeDay": "99.64%",
-    "uptimeWeek": "99.95%",
-    "uptimeMonth": "99.92%",
-    "uptimeYear": "45.14%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "99.93%",
+    "uptimeYear": "45.15%",
     "time": 1191,
     "timeDay": 8001,
     "timeWeek": 5713,
@@ -224,8 +224,7 @@
       "2026-09-10": 1440,
       "2026-09-09": 1440,
       "2026-09-08": 1344,
-      "2026-11-19": 29,
-      "2026-12-17": 5
+      "2026-11-19": 29
     }
   },
   {
@@ -388,7 +387,7 @@
       "2026-06-20": 51,
       "2026-06-26": 122,
       "2026-07-16": 33,
-      "2026-12-17": 107,
+      "2026-12-17": 120,
       "2026-12-16": 1440,
       "2026-12-15": 1440,
       "2026-12-14": 1440,
@@ -534,17 +533,17 @@
     "url": "https://thefootplanet.com/",
     "icon": "https://thefootplanet.com/wp-content/uploads/2023/05/FAVICON-300x299.png",
     "slug": "the-foot-planet",
-    "status": "down",
-    "uptime": "82.49%",
-    "uptimeDay": "2.56%",
+    "status": "up",
+    "uptime": "82.48%",
+    "uptimeDay": "2.57%",
     "uptimeWeek": "2.76%",
     "uptimeMonth": "2.51%",
     "uptimeYear": "70.44%",
     "time": 1000,
-    "timeDay": 194,
+    "timeDay": 192,
     "timeWeek": 192,
     "timeMonth": 170,
-    "timeYear": 860,
+    "timeYear": 858,
     "dailyMinutesDown": {
       "2026-07-20": 302,
       "2026-07-19": 1440,
@@ -661,7 +660,7 @@
       "2026-12-14": 1314,
       "2026-12-15": 1404,
       "2026-12-16": 1392,
-      "2026-12-17": 107
+      "2026-12-17": 120
     }
   }
 ]
