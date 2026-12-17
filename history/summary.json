@@ -4,12 +4,12 @@
     "url": "https://novayasdescalzo.com/",
     "icon": "https://novayasdescalzo.com/img/favicon.ico",
     "slug": "no-vayas-descalzo",
-    "status": "up",
-    "uptime": "79.82%",
-    "uptimeDay": "100.00%",
+    "status": "down",
+    "uptime": "79.83%",
+    "uptimeDay": "99.97%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "99.93%",
-    "uptimeYear": "45.15%",
+    "uptimeYear": "45.26%",
     "time": 1191,
     "timeDay": 8001,
     "timeWeek": 5713,
@@ -224,7 +224,8 @@
       "2026-09-10": 1440,
       "2026-09-09": 1440,
       "2026-09-08": 1344,
-      "2026-11-19": 29
+      "2026-11-19": 29,
+      "2026-12-17": 0
     }
   },
   {
@@ -233,7 +234,7 @@
     "icon": "https://urbankingstore.com/img/favicon.ico",
     "slug": "urban-king-store",
     "status": "down",
-    "uptime": "73.35%",
+    "uptime": "73.32%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -387,7 +388,7 @@
       "2026-06-20": 51,
       "2026-06-26": 122,
       "2026-07-16": 33,
-      "2026-12-17": 137,
+      "2026-12-17": 749,
       "2026-12-16": 1440,
       "2026-12-15": 1440,
       "2026-12-14": 1440,
@@ -534,13 +535,13 @@
     "icon": "https://thefootplanet.com/wp-content/uploads/2023/05/FAVICON-300x299.png",
     "slug": "the-foot-planet",
     "status": "down",
-    "uptime": "82.49%",
-    "uptimeDay": "3.72%",
+    "uptime": "82.46%",
+    "uptimeDay": "2.35%",
     "uptimeWeek": "2.92%",
     "uptimeMonth": "2.55%",
-    "uptimeYear": "70.44%",
+    "uptimeYear": "70.32%",
     "time": 1002,
-    "timeDay": 192,
+    "timeDay": 190,
     "timeWeek": 192,
     "timeMonth": 170,
     "timeYear": 858,
@@ -660,7 +661,7 @@
       "2026-12-14": 1314,
       "2026-12-15": 1404,
       "2026-12-16": 1392,
-      "2026-12-17": 120
+      "2026-12-17": 732
     }
   }
 ]
