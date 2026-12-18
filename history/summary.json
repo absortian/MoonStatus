@@ -7,8 +7,8 @@
     "status": "down",
     "uptime": "79.74%",
     "uptimeDay": "0.00%",
-    "uptimeWeek": "82.12%",
-    "uptimeMonth": "95.82%",
+    "uptimeWeek": "81.25%",
+    "uptimeMonth": "95.62%",
     "uptimeYear": "45.26%",
     "time": 1191,
     "timeDay": 0,
@@ -224,7 +224,7 @@
       "2026-09-09": 1440,
       "2026-09-08": 1344,
       "2026-11-19": 29,
-      "2026-12-18": 1111,
+      "2026-12-18": 1198,
       "2026-12-17": 692
     }
   },
@@ -387,7 +387,7 @@
       "2026-06-20": 51,
       "2026-06-26": 122,
       "2026-07-16": 33,
-      "2026-12-18": 1111,
+      "2026-12-18": 1198,
       "2026-12-17": 1440,
       "2026-12-16": 1440,
       "2026-12-15": 1440,
@@ -534,17 +534,17 @@
     "url": "https://thefootplanet.com/",
     "icon": "https://thefootplanet.com/wp-content/uploads/2023/05/FAVICON-300x299.png",
     "slug": "the-foot-planet",
-    "status": "down",
+    "status": "up",
     "uptime": "82.38%",
-    "uptimeDay": "4.24%",
+    "uptimeDay": "4.26%",
     "uptimeWeek": "3.51%",
     "uptimeMonth": "2.71%",
-    "uptimeYear": "69.99%",
+    "uptimeYear": "69.98%",
     "time": 1018,
-    "timeDay": 185,
-    "timeWeek": 193,
-    "timeMonth": 173,
-    "timeYear": 842,
+    "timeDay": 176,
+    "timeWeek": 191,
+    "timeMonth": 172,
+    "timeYear": 840,
     "dailyMinutesDown": {
       "2026-07-20": 302,
       "2026-07-19": 1440,
@@ -662,7 +662,7 @@
       "2026-12-15": 1404,
       "2026-12-16": 1392,
       "2026-12-17": 1414,
-      "2026-12-18": 1049
+      "2026-12-18": 1137
     }
   }
 ]
